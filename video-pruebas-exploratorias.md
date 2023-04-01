@@ -19,4 +19,4 @@
 * [Prueba exploratoria - 19](PE---19)
 * [Prueba exploratoria - 20](PE---20)
 * [Prueba exploratoria - 21](PE---21)
-* [Prueba exploratoria - 23](PE---22)
+* [Prueba exploratoria - 22](PE---22)
